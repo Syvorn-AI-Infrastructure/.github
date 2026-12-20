@@ -1,3 +1,5 @@
+![SYVORN](./1500x500.jpg)
+
 # SYVORN
 
 **Blockchain infrastructure to develop, create and commercialize AI.**
