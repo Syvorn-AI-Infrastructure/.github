@@ -47,7 +47,3 @@ A development network (devnet) exists. A public testnet is not live yet.
 - **Discord:** https://discord.gg/FZJb2cgGC
 - **X:** https://x.com/syvornai
 - **Telegram:** https://t.me/syvorn_ai
-
----
-
-*São Luís, Brazil.*
