@@ -49,3 +49,11 @@ A development network (devnet) exists. A public testnet is not live yet.
 - **Discord:** https://discord.gg/FZJb2cgGC
 - **X:** https://x.com/syvornai
 - **Telegram:** https://t.me/syvorn_ai
+
+## Donations
+
+Support SYVORN development with a donation to our EVM wallet:
+
+```text
+0x4e6FEE16F63BCDb215dfB6b73a36207dC5d6B9d8
+```
